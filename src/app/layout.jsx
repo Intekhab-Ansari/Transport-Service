@@ -30,12 +30,15 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 export const metadata = {
   metadataBase: new URL('https://transport-service-india.vercel.app'),
   title: {
-    default: 'Vanguard Roadways & Tempo Logistics | Mumbai & All India Truck Transport',
+    default: 'Transport Near Mumbai | Vanguard Roadways & Tempo Logistics (+91 98765 43210)',
     template: '%s | Vanguard Roadways & Logistics',
   },
   description:
-    'Top-rated goods transport and tempo hire in Mumbai, Navi Mumbai, Thane & All-India. Book Tata Ace, Bolero Pickup, 14ft to 32ft container trucks. Local house shifting, Bhiwandi warehouse logistics, JNPT port freight & intercity FTL with GPS live tracking.',
+    'Looking for transport near Mumbai? Vanguard Roadways offers 24/7 Tata Ace, Bolero Pickup & 14ft-32ft truck hire in Mumbai, Navi Mumbai, Thane & Bhiwandi. Call +91 98765 43210 for instant fares & live GPS.',
   keywords: [
+    'transport near Mumbai',
+    'transport service near Mumbai',
+    'tempo service near me Mumbai',
     'tempo service in Mumbai',
     'Tata Ace on rent Mumbai',
     'truck transport Mumbai',
@@ -50,6 +53,16 @@ export const metadata = {
     'All India FTL freight',
     'house shifting Mumbai',
   ],
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/icon-48.png', type: 'image/png', sizes: '48x48' },
+      { url: '/icon-192.png', type: 'image/png', sizes: '192x192' },
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+    ],
+    shortcut: ['/favicon.ico'],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
   authors: [{ name: 'Vanguard Roadways & Transport Co.' }],
   creator: 'Vanguard Roadways & Transport Co.',
   publisher: 'Vanguard Roadways & Transport Co.',
@@ -82,19 +95,19 @@ export const metadata = {
       'Direct fleet tempo & truck transport across Mumbai (Andheri, BKC, Vashi, Thane, Bhiwandi) & Pan-India. Tata Ace, Bolero & 32ft FTL with instant fares & live GPS.',
     images: [
       {
-        url: '/favicon.svg',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Vanguard Roadways Commercial Fleet',
+        alt: 'Vanguard Roadways Commercial Fleet - Transport Near Mumbai',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Vanguard Logistics | Mumbai & All India Goods Transport',
+    title: 'Transport Near Mumbai | Vanguard Logistics (+91 98765 43210)',
     description:
-      'Direct fleet tempo & truck transport across Mumbai, Navi Mumbai, Thane, Pune & Pan-India routes.',
-    images: ['/favicon.svg'],
+      'Direct fleet tempo & truck transport across Mumbai, Navi Mumbai, Thane, Pune & Pan-India routes. Call +91 98765 43210.',
+    images: ['/og-image.png'],
   },
   verification: {
     google: 'V8f0J8ZCCksA3QqysLVFYCU6PckCFFdtCt34JiR86vs',
@@ -111,15 +124,17 @@ export const metadata = {
 export default function RootLayout({ children }) {
   const localBusinessSchema = {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
+    '@type': ['LocalBusiness', 'MovingCompany'],
     '@id': 'https://transport-service-india.vercel.app/#organization',
-    name: 'Vanguard Roadways & Tempo Logistics',
+    name: BUSINESS_CONFIG.brandName,
     alternateName: 'Vanguard Goods Transport Mumbai',
+    description:
+      'Direct fleet goods transport, tempo hire, Tata Ace, Bolero Pickup, and 14ft-32ft container trucks near Mumbai, Navi Mumbai, Thane, Bhiwandi, and Pan-India.',
     url: 'https://transport-service-india.vercel.app',
-    logo: 'https://transport-service-india.vercel.app/favicon.svg',
-    image: 'https://transport-service-india.vercel.app/favicon.svg',
-    telephone: '+91-98765-43210',
-    email: 'dispatch@vanguardlogistics.in',
+    logo: 'https://transport-service-india.vercel.app/icon-512.png',
+    image: 'https://transport-service-india.vercel.app/og-image.png',
+    telephone: BUSINESS_CONFIG.phonePrimary,
+    email: BUSINESS_CONFIG.emailBooking,
     priceRange: '₹₹',
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, UPI, NEFT, RTGS, Credit Card, Corporate Invoicing',
@@ -135,6 +150,85 @@ export default function RootLayout({ children }) {
       '@type': 'GeoCoordinates',
       latitude: 19.076,
       longitude: 72.8777,
+    },
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        telephone: BUSINESS_CONFIG.phonePrimary,
+        contactType: 'customer service',
+        areaServed: ['IN', 'Mumbai', 'Navi Mumbai', 'Thane', 'Pune'],
+        availableLanguage: ['English', 'Hindi', 'Marathi'],
+        contactOption: 'TollFree',
+      },
+      {
+        '@type': 'ContactPoint',
+        telephone: BUSINESS_CONFIG.phoneSecondary,
+        contactType: 'reservations',
+        areaServed: 'IN',
+        availableLanguage: ['English', 'Hindi', 'Marathi'],
+      },
+    ],
+    department: [
+      {
+        '@type': 'LocalBusiness',
+        name: 'Vanguard Andheri East / Western Suburbs Desk',
+        telephone: '+91 98765 43211',
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: 'Unit 8, MIDC Central Road, Andheri East',
+          addressLocality: 'Mumbai',
+          addressRegion: 'Maharashtra',
+          postalCode: '400093',
+          addressCountry: 'IN',
+        },
+      },
+      {
+        '@type': 'LocalBusiness',
+        name: 'Vanguard Thane & Bhiwandi Logistics Hub',
+        telephone: '+91 98765 43212',
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: 'Building B-4, Mankoli Logistics Park, Bhiwandi',
+          addressLocality: 'Thane',
+          addressRegion: 'Maharashtra',
+          postalCode: '421302',
+          addressCountry: 'IN',
+        },
+      },
+    ],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Mumbai & All-India Transport Services',
+      itemListElement: [
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Tata Ace & Mini Tempo Hire Near Mumbai',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: '14ft to 32ft Container Truck & Intercity FTL',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Mumbai House Shifting & Office Relocation',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Bhiwandi Warehouse & JNPT Port Freight',
+          },
+        },
+      ],
     },
     areaServed: [
       { '@type': 'City', name: 'Mumbai' },
@@ -170,7 +264,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${oswald.variable} ${plusJakartaSans.variable}`}>
       <head>
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}

@@ -1,9 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
-  <rect width="48" height="48" rx="8" fill="#12161f"/>
-  <path d="M6 18H28V34H6V18Z" fill="#f95700"/>
-  <path d="M28 22H36L42 27V34H28V22Z" fill="#ffb703"/>
-  <circle cx="14" cy="35" r="4" fill="#ffffff" stroke="#12161f" stroke-width="2"/>
-  <circle cx="35" cy="35" r="4" fill="#ffffff" stroke="#12161f" stroke-width="2"/>
-  <path d="M12 24H22" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-  <path d="M12 28H18" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131b2e"/>
+      <stop offset="100%" stop-color="#0b0f19"/>
+    </linearGradient>
+    <linearGradient id="cargoGrad" x1="8" y1="20" x2="38" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff6b1a"/>
+      <stop offset="100%" stop-color="#e04800"/>
+    </linearGradient>
+    <linearGradient id="cabGrad" x1="38" y1="26" x2="56" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffc533"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bgGrad)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#28354f" stroke-width="1.5"/>
+  <!-- Speed lines -->
+  <path d="M9 15H24" stroke="#f95700" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <path d="M13 19.5H21" stroke="#ffb703" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <!-- Cargo Container -->
+  <rect x="9" y="23" width="29" height="20" rx="3" fill="url(#cargoGrad)"/>
+  <path d="M14 29H27" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.9"/>
+  <path d="M14 34H22" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Truck Cab -->
+  <path d="M39 27H48.5L55 34.5V43H39V27Z" fill="url(#cabGrad)"/>
+  <path d="M42 29.5H47.5L52 34.5H42V29.5Z" fill="#0f172a" opacity="0.85"/>
+  <!-- Chassis & Wheels -->
+  <rect x="9" y="42" width="46" height="2.5" rx="1.25" fill="#334155"/>
+  <circle cx="19" cy="45.5" r="5.5" fill="#ffffff" stroke="#0b0f19" stroke-width="2.5"/>
+  <circle cx="19" cy="45.5" r="2" fill="#f95700"/>
+  <circle cx="46" cy="45.5" r="5.5" fill="#ffffff" stroke="#0b0f19" stroke-width="2.5"/>
+  <circle cx="46" cy="45.5" r="2" fill="#f95700"/>
 </svg>

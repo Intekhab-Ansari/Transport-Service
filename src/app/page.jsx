@@ -26,17 +26,18 @@ import Testimonials from '../components/Testimonials';
 import FaqAccordion from '../components/FaqAccordion';
 
 export const metadata = {
-  title: 'Vanguard Roadways & Tempo Logistics | Mumbai & All India Truck Transport | Tata Ace Hire & Shifting',
+  title: 'Transport Near Mumbai | Vanguard Roadways & Tempo Logistics | Call +91 98765 43210',
   description:
-    'Top-rated goods transport and tempo hire in Mumbai, Navi Mumbai, Thane & All-India. Book Tata Ace, Bolero Pickup, 14ft to 32ft container trucks. Local house shifting, Bhiwandi warehouse logistics, JNPT port freight & intercity FTL with GPS live tracking.',
+    'Need reliable transport near Mumbai? Book Tata Ace, Bolero Pickup & 14ft-32ft container trucks 24/7 in Mumbai, Navi Mumbai, Thane & Bhiwandi. Call +91 98765 43210 or WhatsApp for instant fares & live GPS tracking.',
   alternates: {
     canonical: 'https://transport-service-india.vercel.app/',
   },
   openGraph: {
-    title: 'Vanguard Logistics | Direct Tempo & Truck Transport in Mumbai & Pan-India',
+    title: 'Transport Near Mumbai | Vanguard Logistics (+91 98765 43210)',
     description:
-      'Direct fleet tempo & truck transport across Mumbai (Andheri, BKC, Vashi, Thane, Bhiwandi) & Pan-India. Tata Ace, Bolero & 32ft FTL with instant fares & live GPS.',
+      'Direct fleet tempo & truck transport across Mumbai (Andheri, BKC, Vashi, Thane, Bhiwandi) & Pan-India. Call +91 98765 43210 for instant fares & live GPS.',
     url: 'https://transport-service-india.vercel.app/',
+    images: ['/og-image.png'],
   },
 };
 
