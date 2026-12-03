@@ -39,8 +39,7 @@ export default function Navbar() {
     <>
       {/* 1. Thin Clean Utility Top Bar */}
       <div className="top-bar-clean">
-        <div className="container top-bar-clean-inner">
-          <span className="top-yard-note">Fleet Yard: Nigdi / Bhosari MIDC, Pune & APMC Vashi, Navi Mumbai</span>
+        <div className="container top-bar-clean-inner" style={{ justifyContent: 'flex-end' }}>
           <div className="top-links-right">
             <span>24/7 Dispatch Hotline:</span>
             <a href={`tel:${BUSINESS_CONFIG.phonePrimary.replace(/\s+/g, '')}`} className="top-phone-link">
