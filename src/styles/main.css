@@ -117,11 +117,11 @@ img {
 }
 
 .section-py {
-  padding: 2.85rem 0;
+  padding: 3.75rem 0;
 }
 
 .section-py-sm {
-  padding: 1.85rem 0;
+  padding: 2.25rem 0;
 }
 
 /* Alternating Section Backgrounds */
@@ -226,24 +226,25 @@ img {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  padding: 0.65rem 1.35rem;
+  padding: 0.72rem 1.45rem;
   font-family: var(--font-body);
   font-size: 0.9rem;
   font-weight: 700;
-  border-radius: var(--radius-sm);
-  transition: all 0.2s ease;
+  border-radius: 8px;
+  transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1);
   white-space: nowrap;
 }
 
 .btn-primary {
-  background-color: var(--accent-orange);
+  background: linear-gradient(135deg, #ff6a1a 0%, #e84d00 100%);
   color: var(--text-white);
-  box-shadow: var(--shadow-orange);
+  box-shadow: 0 8px 20px rgba(249, 87, 0, 0.32);
 }
 
 .btn-primary:hover {
-  background-color: var(--accent-orange-hover);
-  transform: translateY(-1px);
+  background: linear-gradient(135deg, #ff7830 0%, #f95700 100%);
+  box-shadow: 0 10px 24px rgba(249, 87, 0, 0.42);
+  transform: translateY(-2px);
 }
 
 .btn-secondary {
@@ -255,17 +256,20 @@ img {
 .btn-secondary:hover {
   background-color: var(--bg-card-hover);
   border-color: var(--accent-orange);
+  transform: translateY(-2px);
 }
 
 .btn-whatsapp {
-  background-color: #25D366;
+  background: linear-gradient(135deg, #25d366 0%, #16a34a 100%);
   color: #ffffff;
   font-weight: 700;
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.25);
 }
 
 .btn-whatsapp:hover {
-  background-color: #1eb956;
-  transform: translateY(-1px);
+  background: linear-gradient(135deg, #2be06f 0%, #1eb956 100%);
+  box-shadow: 0 10px 24px rgba(34, 197, 94, 0.35);
+  transform: translateY(-2px);
 }
 
 .btn-sm {
@@ -313,34 +317,34 @@ img {
 .card-light {
   background-color: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: var(--radius-md);
-  padding: 1.5rem;
-  box-shadow: var(--shadow-light-card);
-  transition: all 0.2s ease;
+  border-radius: 12px;
+  padding: 1.65rem;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
 .card-light:hover {
-  border-color: var(--accent-orange);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  border-color: rgba(249, 87, 0, 0.45);
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.09);
 }
 
 .card-light-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.85rem;
 }
 
 .service-icon-box {
-  width: 40px;
-  height: 40px;
-  background-color: rgba(249, 87, 0, 0.1);
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, rgba(249, 87, 0, 0.14) 0%, rgba(255, 183, 3, 0.12) 100%);
   color: var(--accent-orange);
-  border-radius: 6px;
+  border-radius: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
