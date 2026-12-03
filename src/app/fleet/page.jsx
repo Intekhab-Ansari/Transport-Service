@@ -19,13 +19,13 @@ export const metadata = {
   description:
     'Explore Vanguard Roadways commercial fleet: Tata Ace (750kg), Mahindra Bolero Maxi Truck (1.5 Ton), 14ft Eicher (4 Ton), 19ft Container (7 Ton), and 32ft Multi-Axle (15 Ton). Detailed load dimensions, deck sizes, and per-km tariffs.',
   alternates: {
-    canonical: 'https://transport-service-six.vercel.app/fleet',
+    canonical: 'https://transport-service-india.vercel.app/fleet',
   },
   openGraph: {
     title: 'Commercial Vehicle Fleet Specifications | Vanguard Roadways Mumbai & Pune',
     description:
       'Inspect load body dimensions, payload capacities, and real vehicle photos of our company-owned fleet.',
-    url: 'https://transport-service-six.vercel.app/fleet',
+    url: 'https://transport-service-india.vercel.app/fleet',
   },
 };
 
@@ -38,13 +38,13 @@ export default function FleetPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://transport-service-six.vercel.app/',
+        item: 'https://transport-service-india.vercel.app/',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Fleet Specifications',
-        item: 'https://transport-service-six.vercel.app/fleet',
+        item: 'https://transport-service-india.vercel.app/fleet',
       },
     ],
   };

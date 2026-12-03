@@ -4,6 +4,6 @@ export default function robots() {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://transport-service-six.vercel.app/sitemap.xml',
+    sitemap: 'https://transport-service-india.vercel.app/sitemap.xml',
   };
 }

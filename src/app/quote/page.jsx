@@ -18,13 +18,13 @@ export const metadata = {
   description:
     'Calculate live transport fares with itemized per-km tariffs, labor loading helpers, and transit insurance. Book Tata Ace, Bolero, 14ft to 32ft trucks with zero hidden fees.',
   alternates: {
-    canonical: 'https://transport-service-six.vercel.app/quote',
+    canonical: 'https://transport-service-india.vercel.app/quote',
   },
   openGraph: {
     title: 'Instant Freight & Tempo Fare Estimator | Vanguard Roadways',
     description:
       'Transparent tariff calculator with zero surprise charges. Instant WhatsApp quote & callback booking.',
-    url: 'https://transport-service-six.vercel.app/quote',
+    url: 'https://transport-service-india.vercel.app/quote',
   },
 };
 
@@ -43,13 +43,13 @@ export default function QuotePage({ searchParams }) {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://transport-service-six.vercel.app/',
+        item: 'https://transport-service-india.vercel.app/',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Fare Estimator',
-        item: 'https://transport-service-six.vercel.app/quote',
+        item: 'https://transport-service-india.vercel.app/quote',
       },
     ],
   };

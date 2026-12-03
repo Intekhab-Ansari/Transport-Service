@@ -17,13 +17,13 @@ export const metadata = {
   description:
     'Track your transport consignment in real-time. Enter LR or Docket number for live GPS telemetry, driver contact, transit status checkpoints, and electronic proof of delivery.',
   alternates: {
-    canonical: 'https://transport-service-six.vercel.app/tracking',
+    canonical: 'https://transport-service-india.vercel.app/tracking',
   },
   openGraph: {
     title: 'Live Consignment & Fleet GPS Tracking | Vanguard Roadways',
     description:
       'Real-time GPS tracking for active shipments across Mumbai, Pune, and Pan-India highways.',
-    url: 'https://transport-service-six.vercel.app/tracking',
+    url: 'https://transport-service-india.vercel.app/tracking',
   },
 };
 
@@ -36,13 +36,13 @@ export default function TrackingPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://transport-service-six.vercel.app/',
+        item: 'https://transport-service-india.vercel.app/',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Live Consignment Tracking',
-        item: 'https://transport-service-six.vercel.app/tracking',
+        item: 'https://transport-service-india.vercel.app/tracking',
       },
     ],
   };

@@ -20,13 +20,13 @@ export const metadata = {
   description:
     'Learn about Vanguard Roadways: Est. 2008 in Pune & Mumbai. 65+ company-owned commercial vehicles, full-time verified drivers, dedicated maintenance yards, and corporate GST compliance.',
   alternates: {
-    canonical: 'https://transport-service-six.vercel.app/about',
+    canonical: 'https://transport-service-india.vercel.app/about',
   },
   openGraph: {
     title: 'About Us | Vanguard Roadways & Logistics',
     description:
       'From a single Tata Ace in 2008 to an asset-heavy 65+ commercial vehicle fleet across Western India.',
-    url: 'https://transport-service-six.vercel.app/about',
+    url: 'https://transport-service-india.vercel.app/about',
   },
 };
 
@@ -39,13 +39,13 @@ export default function AboutPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://transport-service-six.vercel.app/',
+        item: 'https://transport-service-india.vercel.app/',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'About Vanguard Roadways',
-        item: 'https://transport-service-six.vercel.app/about',
+        item: 'https://transport-service-india.vercel.app/about',
       },
     ],
   };
@@ -58,7 +58,7 @@ export default function AboutPage() {
     publisher: {
       '@type': 'Organization',
       name: 'Vanguard Roadways & Tempo Logistics',
-      url: 'https://transport-service-six.vercel.app',
+      url: 'https://transport-service-india.vercel.app',
     },
   };
 

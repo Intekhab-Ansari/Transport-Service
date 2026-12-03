@@ -28,7 +28,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  metadataBase: new URL('https://transport-service-six.vercel.app'),
+  metadataBase: new URL('https://transport-service-india.vercel.app'),
   title: {
     default: 'Vanguard Roadways & Tempo Logistics | Mumbai & All India Truck Transport',
     template: '%s | Vanguard Roadways & Logistics',
@@ -75,7 +75,7 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://transport-service-six.vercel.app/',
+    url: 'https://transport-service-india.vercel.app/',
     siteName: 'Vanguard Roadways & Tempo Logistics Mumbai',
     title: 'Vanguard Logistics | Direct Tempo & Truck Transport in Mumbai & Pan-India',
     description:
@@ -112,12 +112,12 @@ export default function RootLayout({ children }) {
   const localBusinessSchema = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    '@id': 'https://transport-service-six.vercel.app/#organization',
+    '@id': 'https://transport-service-india.vercel.app/#organization',
     name: 'Vanguard Roadways & Tempo Logistics',
     alternateName: 'Vanguard Goods Transport Mumbai',
-    url: 'https://transport-service-six.vercel.app',
-    logo: 'https://transport-service-six.vercel.app/favicon.svg',
-    image: 'https://transport-service-six.vercel.app/favicon.svg',
+    url: 'https://transport-service-india.vercel.app',
+    logo: 'https://transport-service-india.vercel.app/favicon.svg',
+    image: 'https://transport-service-india.vercel.app/favicon.svg',
     telephone: '+91-98765-43210',
     email: 'dispatch@vanguardlogistics.in',
     priceRange: '₹₹',

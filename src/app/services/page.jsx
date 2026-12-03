@@ -21,13 +21,13 @@ export const metadata = {
   description:
     'Comprehensive transport services: Tata Ace tempo rental, local house shifting, intercity full truckload (FTL), Bhiwandi warehouse logistics, JNPT port freight, and industrial machinery haulage.',
   alternates: {
-    canonical: 'https://transport-service-six.vercel.app/services',
+    canonical: 'https://transport-service-india.vercel.app/services',
   },
   openGraph: {
     title: 'Commercial Goods Transport & Logistics Services | Vanguard Roadways',
     description:
       'From 1BHK house shifting to 32ft container industrial freight. Company-owned fleet, transparent pricing, verified drivers.',
-    url: 'https://transport-service-six.vercel.app/services',
+    url: 'https://transport-service-india.vercel.app/services',
   },
 };
 
@@ -49,13 +49,13 @@ export default function ServicesPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://transport-service-six.vercel.app/',
+        item: 'https://transport-service-india.vercel.app/',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Services',
-        item: 'https://transport-service-six.vercel.app/services',
+        item: 'https://transport-service-india.vercel.app/services',
       },
     ],
   };

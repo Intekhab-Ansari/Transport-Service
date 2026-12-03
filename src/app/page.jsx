@@ -30,13 +30,13 @@ export const metadata = {
   description:
     'Top-rated goods transport and tempo hire in Mumbai, Navi Mumbai, Thane & All-India. Book Tata Ace, Bolero Pickup, 14ft to 32ft container trucks. Local house shifting, Bhiwandi warehouse logistics, JNPT port freight & intercity FTL with GPS live tracking.',
   alternates: {
-    canonical: 'https://transport-service-six.vercel.app/',
+    canonical: 'https://transport-service-india.vercel.app/',
   },
   openGraph: {
     title: 'Vanguard Logistics | Direct Tempo & Truck Transport in Mumbai & Pan-India',
     description:
       'Direct fleet tempo & truck transport across Mumbai (Andheri, BKC, Vashi, Thane, Bhiwandi) & Pan-India. Tata Ace, Bolero & 32ft FTL with instant fares & live GPS.',
-    url: 'https://transport-service-six.vercel.app/',
+    url: 'https://transport-service-india.vercel.app/',
   },
 };
 

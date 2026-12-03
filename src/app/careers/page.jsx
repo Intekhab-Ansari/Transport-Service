@@ -5,13 +5,13 @@ export const metadata = {
   description:
     'Join Vanguard Roadways as a commercial vehicle driver or attach your Tata Ace, Bolero, or truck to our fleet. Timely weekly/monthly payouts, fuel advances, and accident insurance.',
   alternates: {
-    canonical: 'https://transport-service-six.vercel.app/careers',
+    canonical: 'https://transport-service-india.vercel.app/careers',
   },
   openGraph: {
     title: 'Commercial Driver Jobs & Fleet Attachment | Vanguard Roadways',
     description:
       'Guaranteed monthly settlements, fuel advances, and medical insurance for commercial vehicle drivers and owners.',
-    url: 'https://transport-service-six.vercel.app/careers',
+    url: 'https://transport-service-india.vercel.app/careers',
   },
 };
 
@@ -24,13 +24,13 @@ export default function CareersPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://transport-service-six.vercel.app/',
+        item: 'https://transport-service-india.vercel.app/',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Careers & Attachment',
-        item: 'https://transport-service-six.vercel.app/careers',
+        item: 'https://transport-service-india.vercel.app/careers',
       },
     ],
   };

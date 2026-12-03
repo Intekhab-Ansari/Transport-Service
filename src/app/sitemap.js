@@ -1,5 +1,5 @@
 export default function sitemap() {
-  const baseUrl = 'https://transport-service-six.vercel.app';
+  const baseUrl = 'https://transport-service-india.vercel.app';
   const now = new Date();
 
   return [

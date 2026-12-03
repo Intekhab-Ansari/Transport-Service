@@ -17,13 +17,13 @@ export const metadata = {
   description:
     'Contact Vanguard Roadways dispatch desk. APMC Truck Terminal, Vashi, Navi Mumbai & Nigdi/Bhosari MIDC, Pune. 24/7 hotline +91-98765-43210 & WhatsApp quote assistance.',
   alternates: {
-    canonical: 'https://transport-service-six.vercel.app/contact',
+    canonical: 'https://transport-service-india.vercel.app/contact',
   },
   openGraph: {
     title: 'Contact Vanguard Roadways Dispatch Yard | 24/7 Logistics Desk',
     description:
       'Direct dispatch desk and maintenance yard locations in Mumbai, Navi Mumbai, Thane, and Pune.',
-    url: 'https://transport-service-six.vercel.app/contact',
+    url: 'https://transport-service-india.vercel.app/contact',
   },
 };
 
@@ -40,13 +40,13 @@ export default function ContactPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://transport-service-six.vercel.app/',
+        item: 'https://transport-service-india.vercel.app/',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Contact & Control Room',
-        item: 'https://transport-service-six.vercel.app/contact',
+        item: 'https://transport-service-india.vercel.app/contact',
       },
     ],
   };
@@ -55,7 +55,7 @@ export default function ContactPage() {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
     name: 'Vanguard Roadways Dispatch & Yard Office Contact',
-    url: 'https://transport-service-six.vercel.app/contact',
+    url: 'https://transport-service-india.vercel.app/contact',
     mainEntity: {
       '@type': 'LocalBusiness',
       name: 'Vanguard Roadways & Tempo Logistics',
