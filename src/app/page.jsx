@@ -89,7 +89,7 @@ export default function HomePage() {
             </h1>
 
             <p className="hero-subline-compact">
-              Company-owned fleet of 65+ commercial tempos (Tata Ace, Bolero Pickup) and heavy trucks (14ft, 19ft, 32ft FTL) for house shifting, Bhiwandi warehousing, JNPT port freight, and intercity logistics.
+              Direct Tata Ace, Bolero Pickup & 14ft–32ft container trucks across Mumbai, Navi Mumbai, Thane & Pan-India. Instant fares, zero middlemen.
             </p>
 
             <div className="hero-photo-ctas">
@@ -141,10 +141,10 @@ export default function HomePage() {
       <section className="section-py section-light" id="services-overview">
         <div className="container">
           <div className="section-header">
-            <span className="section-tag-light">CARGO & LOGISTICS SOLUTIONS</span>
-            <h2 className="section-title-light">TRANSPORT SERVICES BUILT FOR SPEED & SAFETY</h2>
+            <span className="section-tag-light">OUR SERVICES</span>
+            <h2 className="section-title-light">SIMPLE, RELIABLE TRANSPORT</h2>
             <p className="section-subtitle-light">
-              From shop parcel drops to multi-ton factory machinery across state borders, we dispatch the exact right vehicle with experienced crew.
+              Right vehicle, verified driver, and upfront fare — from local shifting to pan-India cargo.
             </p>
           </div>
 
@@ -155,18 +155,14 @@ export default function HomePage() {
                   <div className="service-icon-box">
                     <Truck size={22} />
                   </div>
-                  <span className="badge-light-tag">Own Vehicles</span>
+                  <span className="badge-light-tag">Direct Fleet</span>
                 </div>
 
                 <h3 className="card-light-title">{svc.title}</h3>
                 <p className="card-light-tagline">{svc.tagline}</p>
 
-                <div className="card-light-ideal">
-                  <strong>Best for:</strong> {svc.idealFor}
-                </div>
-
                 <ul className="card-light-list">
-                  {svc.features.slice(0, 3).map((feat, i) => (
+                  {svc.features.slice(0, 2).map((feat, i) => (
                     <li key={i}>
                       <CheckCircle2 size={14} color="var(--accent-orange)" />
                       <span>{feat}</span>
@@ -180,7 +176,7 @@ export default function HomePage() {
                     href="/services"
                     className="card-light-btn"
                   >
-                    <span>Details</span>
+                    <span>Explore</span>
                     <ChevronRight size={15} />
                   </Link>
                 </div>
@@ -194,10 +190,10 @@ export default function HomePage() {
       <section className="section-py section-dark" id="fleet-section">
         <div className="container">
           <div className="section-header">
-            <span className="section-tag">INSPECT OUR COMMERCIAL FLEET</span>
-            <h2 className="section-title">THE VANGUARD FLEET: READY FOR IMMEDIATE DISPATCH</h2>
+            <span className="section-tag">OUR FLEET</span>
+            <h2 className="section-title">CHOOSE YOUR VEHICLE</h2>
             <p className="section-subtitle">
-              Company-owned vehicles with regular mechanical fitness checks at our dedicated Pune & Mumbai terminals. Click below to view dimensions and hire rates.
+              65+ company-owned tempos & trucks ready for 30-minute dispatch across Mumbai.
             </p>
           </div>
 
@@ -221,53 +217,48 @@ export default function HomePage() {
                   <ShieldCheck size={28} color="var(--accent-green)" />
                   <div>
                     <div style={{ fontWeight: '800', fontSize: '1.1rem', color: '#0f172a' }}>100% Direct Fleet</div>
-                    <div style={{ fontSize: '0.78rem', color: '#64748b' }}>Zero third-party driver commissions</div>
+                    <div style={{ fontSize: '0.78rem', color: '#64748b' }}>Zero broker commissions</div>
                   </div>
                 </div>
               </div>
             </div>
 
             <div className="why-us-info">
-              <span className="section-tag-light">DIRECT FLEET ADVANTAGE</span>
-              <h2 className="section-title-light">WHY MUMBAI & PUNE BUSINESSES TRUST VANGUARD</h2>
-              <p className="section-subtitle-light" style={{ marginBottom: '1.75rem' }}>
-                App aggregators act as middleman brokers who auction your booking to whoever is nearby. We are asset owners who maintain our own fleet, employ vetted drivers, and guarantee pickup.
+              <span className="section-tag-light">THE VANGUARD DIFFERENCE</span>
+              <h2 className="section-title-light">NO BROKERS. NO SURPRISES.</h2>
+              <p className="section-subtitle-light" style={{ marginBottom: '1.5rem' }}>
+                We own our trucks and employ our drivers — giving you guaranteed pickup, fixed rates, and GST billing.
               </p>
 
               <div className="comparison-table-wrap">
                 <table className="comparison-table">
                   <thead>
                     <tr>
-                      <th>Service Guarantee</th>
+                      <th>Guarantee</th>
                       <th className="th-vanguard">Vanguard Roadways</th>
-                      <th className="th-aggregator">Booking Apps / Brokers</th>
+                      <th className="th-aggregator">Booking Apps</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr>
-                      <td>Fleet Control</td>
-                      <td className="td-highlight"><CheckCircle2 size={16} /> 65+ Company Owned</td>
-                      <td className="td-muted">Random unverified drivers</td>
+                      <td>Fleet</td>
+                      <td className="td-highlight"><CheckCircle2 size={16} /> 65+ Owned Vehicles</td>
+                      <td className="td-muted">Unverified third-party</td>
                     </tr>
                     <tr>
-                      <td>Driver Cancellation</td>
-                      <td className="td-highlight"><CheckCircle2 size={16} /> 0% — Guaranteed Turnout</td>
-                      <td className="td-muted">Frequent last-minute cancels</td>
+                      <td>Pickup</td>
+                      <td className="td-highlight"><CheckCircle2 size={16} /> 0% Cancellation</td>
+                      <td className="td-muted">Last-minute cancels</td>
                     </tr>
                     <tr>
-                      <td>Fare Pricing</td>
-                      <td className="td-highlight"><CheckCircle2 size={16} /> Transparent Fixed Rates</td>
-                      <td className="td-muted">Surge pricing & hidden fees</td>
+                      <td>Pricing</td>
+                      <td className="td-highlight"><CheckCircle2 size={16} /> Fixed Upfront Fare</td>
+                      <td className="td-muted">Surge & hidden fees</td>
                     </tr>
                     <tr>
-                      <td>Billing & E-Way</td>
-                      <td className="td-highlight"><CheckCircle2 size={16} /> Valid GST & Digital E-Way</td>
-                      <td className="td-muted">Complicated corporate billing</td>
-                    </tr>
-                    <tr>
-                      <td>Support Desk</td>
-                      <td className="td-highlight"><CheckCircle2 size={16} /> 24/7 Yard Master Phone</td>
-                      <td className="td-muted">Chatbot ticket queues</td>
+                      <td>Support</td>
+                      <td className="td-highlight"><CheckCircle2 size={16} /> 24/7 Direct Phone</td>
+                      <td className="td-muted">Chatbot queues</td>
                     </tr>
                   </tbody>
                 </table>
@@ -277,86 +268,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. HIGH-TRAFFIC INDUSTRIAL CORRIDORS */}
+      {/* 6. MUMBAI HUBS & REVIEWS */}
       <section className="section-py section-dark">
         <div className="container">
           <div className="section-header">
-            <span className="section-tag">HIGH FREQUENCY HIGHWAY RUNS</span>
-            <h2 className="section-title">DAILY EXPRESS FREIGHT CORRIDORS</h2>
+            <span className="section-tag">LOCAL COVERAGE</span>
+            <h2 className="section-title">FAST PICKUP ACROSS MUMBAI & MMR</h2>
             <p className="section-subtitle">
-              Daily dedicated departures connecting Maharashtra, Gujarat, and South India logistics belts.
-            </p>
-          </div>
-
-          <div className="corridor-cards-grid">
-            <div className="corridor-card">
-              <div className="corridor-header">
-                <span className="corridor-badge">Daily Express Runs</span>
-                <span className="corridor-transit">3 - 5 Hours</span>
-              </div>
-              <h3 className="corridor-title">Mumbai ⇄ Pune Expressway</h3>
-              <p className="corridor-desc">
-                High-speed connectivity between APMC Vashi/Bhiwandi and Bhosari/Chakan MIDC industrial zones.
-              </p>
-              <div className="corridor-details">
-                <div><strong>Capacity:</strong> Tata Ace to 32ft Multi-Axle</div>
-                <div><strong>Departures:</strong> Hourly day & night slots</div>
-              </div>
-              <Link href="/quote" className="corridor-btn">
-                <span>Check Corridor Tariff</span>
-                <ArrowRight size={14} />
-              </Link>
-            </div>
-
-            <div className="corridor-card">
-              <div className="corridor-header">
-                <span className="corridor-badge">Port & Cargo Express</span>
-                <span className="corridor-transit">Same-Day Port Clearance</span>
-              </div>
-              <h3 className="corridor-title">JNPT Nhava Sheva ⇄ Bhiwandi</h3>
-              <p className="corridor-desc">
-                Specialized container trailer and 19ft/24ft container transport from Nhava Sheva port to warehouse clusters.
-              </p>
-              <div className="corridor-details">
-                <div><strong>Capacity:</strong> 20ft/40ft Port Containers & FTL</div>
-                <div><strong>Documentation:</strong> Custom clearance handling</div>
-              </div>
-              <Link href="/quote" className="corridor-btn">
-                <span>Check Port Rates</span>
-                <ArrowRight size={14} />
-              </Link>
-            </div>
-
-            <div className="corridor-card">
-              <div className="corridor-header">
-                <span className="corridor-badge">Interstate National Corridor</span>
-                <span className="corridor-transit">24 - 36 Hours</span>
-              </div>
-              <h3 className="corridor-title">Mumbai ⇄ Gujarat & Bangalore</h3>
-              <p className="corridor-desc">
-                Full Truckload (FTL) highway logistics connecting Mumbai/Navi Mumbai to Surat, Ahmedabad, and Bangalore.
-              </p>
-              <div className="corridor-details">
-                <div><strong>Capacity:</strong> 14ft, 19ft & 32ft HQ Containers</div>
-                <div><strong>Security:</strong> FastTag enabled, GPS tracked</div>
-              </div>
-              <Link href="/quote" className="corridor-btn">
-                <span>Check FTL Pricing</span>
-                <ArrowRight size={14} />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 7. COVERAGE HUBS & REVIEWS */}
-      <section className="section-py section-light">
-        <div className="container">
-          <div className="section-header">
-            <span className="section-tag-light">HYPERLOCAL PRESENCE</span>
-            <h2 className="section-title-light">MUMBAI, MMR & PUNE DISPATCH HUBS</h2>
-            <p className="section-subtitle-light">
-              With yards stationed near major highway arteries, our vehicles reach your loading dock within 30 to 45 minutes.
+              Vehicles stationed in Vashi, Andheri, Bhiwandi & Thane reach you in 30–45 minutes.
             </p>
           </div>
 
@@ -364,35 +283,30 @@ export default function HomePage() {
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
             gap: '1.25rem',
-            marginBottom: '3rem'
+            marginBottom: '3.5rem'
           }}>
             {(BUSINESS_CONFIG.mumbaiServiceZones || []).map((zone, idx) => (
-              <div key={idx} style={{
-                background: '#ffffff',
-                border: '1px solid #e2e8f0',
-                borderRadius: '8px',
-                padding: '1.25rem',
-                boxShadow: '0 2px 4px rgba(0,0,0,0.04)'
-              }}>
+              <div key={idx} className="corridor-card" style={{ padding: '1.35rem' }}>
                 <div style={{
                   display: 'flex',
                   alignItems: 'center',
                   gap: '0.5rem',
                   fontWeight: '700',
                   fontSize: '1rem',
-                  color: '#0f172a',
+                  color: '#ffffff',
                   marginBottom: '0.85rem'
                 }}>
                   <MapPin size={18} color="var(--accent-orange)" />
                   <span>{zone.region}</span>
                 </div>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
-                  {zone.areas.map((area, i) => (
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
+                  {zone.areas.slice(0, 5).map((area, i) => (
                     <span key={i} style={{
                       fontSize: '0.75rem',
-                      background: '#f1f5f9',
-                      color: '#334155',
-                      padding: '0.2rem 0.5rem',
+                      background: 'rgba(255,255,255,0.06)',
+                      border: '1px solid rgba(255,255,255,0.1)',
+                      color: '#cbd5e1',
+                      padding: '0.25rem 0.55rem',
                       borderRadius: '4px',
                       fontWeight: '500'
                     }}>
@@ -406,22 +320,19 @@ export default function HomePage() {
 
           {/* Testimonials */}
           <div className="section-header">
-            <span className="section-tag-light">CUSTOMER EXPERIENCES</span>
-            <h2 className="section-title-light">WHAT BUSINESSES & FAMILIES SAY</h2>
+            <span className="section-tag">CLIENT TRUST</span>
+            <h2 className="section-title">TRUSTED BY BUSINESSES & FAMILIES</h2>
           </div>
           <Testimonials />
         </div>
       </section>
 
-      {/* 8. FAQ ACCORDION */}
-      <section className="section-py section-dark">
+      {/* 7. FAQ ACCORDION */}
+      <section className="section-py section-light">
         <div className="container">
           <div className="section-header text-center">
-            <span className="section-tag">COMMON QUESTIONS</span>
-            <h2 className="section-title">FREQUENTLY ASKED QUESTIONS</h2>
-            <p className="section-subtitle">
-              Clear answers on tempo hire, vehicle capacities, transit insurance, and billing terms.
-            </p>
+            <span className="section-tag-light">QUICK ANSWERS</span>
+            <h2 className="section-title-light">FREQUENTLY ASKED QUESTIONS</h2>
           </div>
 
           <FaqAccordion />
